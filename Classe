@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EjClasse</title>
+<body>
+    <label for="fdate">Rellename esta </label>
+    <input type = "date" id="date">
+
+
+
+    <main>
+        <!-- se ejecuta el metodo "post" dentro de la direccion-->
+        <form action= "" method="post"> </form>
+ 
+    </main>
+</body>
+</head> 
