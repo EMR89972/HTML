@@ -1,0 +1,122 @@
+/* PALETA */
+:root {
+    --blau-fosc: #0A1A2F;
+    --blau: #1E3A5F;
+    --blau-clar: #4A6FA5;
+    --taronja: #FF8C42;
+    --taronja-clar: #FFB37A;
+    --blanc: #F5F5F5;
+}
+
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--blau-fosc);
+    color: var(--blanc);
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--blau);
+    padding: 15px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 0;
+}
+
+.navbar a {
+    color: var(--taronja);
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: var(--taronja-clar);
+    text-shadow: 0 0 5px var(--taronja);
+}
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: var(--blau);
+    text-align: center;
+    color: var(--blau-fosc);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+footer img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+/* PRESENTACIÓ */
+.presentacio {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HOBBIES */
+.hobby-section {
+    width: 80%;
+    margin: auto;
+}
+
+/* TRIVIAL */
+.pregunta {
+    background-color: var(--blau-clar);
+    padding: 20px;
+    margin: 20px auto;
+    width: 70%;
+    border-radius: 10px;
+}
+
+.resposta {
+    background-color: var(--taronja);
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.resposta:hover {
+    background-color: var(--taronja-clar);
+}
+
+.resposta-correcta {
+    background-color: green !important;
+}
+
+.resposta-incorrecta {
+    background-color: red !important;
+}
+
+/* CONTACTE */
+form {
+    width: 60%;
+    margin: auto;
+    background-color: var(--blau-clar);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+input:invalid {
+    border: 2px solid red;
+}
