@@ -51,6 +51,7 @@ footer {
     color: var(--blau-fosc);
     font-weight: bold;
     font-size: 20px;
+    size: 50px
 }
 
 footer img {

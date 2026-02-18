@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacte - Eric Marchante</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Presentació</a></li>
+            <li><a href="hobbies.html">Aficions</a></li>
+            <li><a href="trivial.html">Joc</a></li>
+            <li><a href="contact.html">Contacte</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <form id="contact-form" novalidate>
+        <h2>Formulari de contacte</h2>
+
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required minlength="3" placeholder="Escriu el teu nom">
+
+        <label for="email">Correu electrònic</label>
+        <input type="email" id="email" name="email" required placeholder="exemple@correu.com">
+
+        <label for="assumpte">Assumpte</label>
+        <input type="text" id="assumpte" name="assumpte" required minlength="5" placeholder="Motiu del missatge">
+
+        <label for="missatge">Missatge</label>
+        <textarea id="missatge" name="missatge" rows="4" required minlength="10" placeholder="Escriu el teu missatge"></textarea>
+
+        <input type="submit" value="Enviar">
+    </form>
+</main>
+
+<footer>
+    <p>Creat per Eric Marchante Rios</p>
+    <div class="socials">
+        <a href="https://github.com/EMR89972" target="_blank">
+            <img src="img/github.png" alt="GitHub">
+        </a>
+        <a href="https://www.linkedin.com/in/eric-marchante-rios-6a896629a/" target="_blank">
+            <img src="img/linkedin.png" alt="LinkedIn">
+        </a>
+    </div>
+</footer>
+
+<script>
+    const form = document.getElementById("contact-form");
+    const nomInput = document.getElementById("nom");
+    const emailInput = document.getElementById("email");
+
+    function validarCamp(input) {
+        if (!input.checkValidity()) {
+            input.style.border = "2px solid red";
+        } else {
+            input.style.border = "2px solid limegreen";
+        }
+    }
+
+    nomInput.addEventListener("input", () => validarCamp(nomInput));
+    emailInput.addEventListener("input", () => validarCamp(emailInput));
+
+    form.addEventListener("submit", (e) => {
+        if (!form.checkValidity()) {
+            e.preventDefault();
+            alert("Revisa els camps marcats en vermell.");
+        }
+    });
+</script>
+
+</body>
+</html>

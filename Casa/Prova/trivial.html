@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Trivial - Eric Marchante</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Presentació</a></li>
+            <li><a href="hobbies.html">Aficions</a></li>
+            <li><a href="trivial.html">Joc</a></li>
+            <li><a href="contact.html">Contacte</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="pregunta">
+        <h2>Pregunta 1: Quin rol tens al projecte?</h2>
+        <div class="resposta" data-resultat="incorrecte">Programador de xarxes</div>
+        <div class="resposta" data-resultat="correcte">Game Designer</div>
+        <div class="resposta" data-resultat="incorrecte">Artista 3D</div>
+        <div class="resposta" data-resultat="incorrecte">Tester extern</div>
+    </section>
+
+    <section class="pregunta">
+        <h2>Pregunta 2: Quin llenguatge és més habitual per a videojocs?</h2>
+        <div class="resposta" data-resultat="incorrecte">HTML</div>
+        <div class="resposta" data-resultat="correcte">C#</div>
+        <div class="resposta" data-resultat="incorrecte">SQL</div>
+        <div class="resposta" data-resultat="incorrecte">Bash</div>
+    </section>
+</main>
+
+<footer>
+    <p>Creat per Eric Marchante Rios</p>
+    <div class="socials">
+        <a href="https://github.com/EMR89972" target="_blank">
+            <img src="img/github.png" alt="GitHub">
+        </a>
+        <a href="https://www.linkedin.com/in/eric-marchante-rios-6a896629a/" target="_blank">
+            <img src="img/linkedin.png" alt="LinkedIn">
+        </a>
+    </div>
+</footer>
+
+<script>
+    const respostes = document.querySelectorAll(".resposta");
+
+    respostes.forEach(resposta => {
+        resposta.addEventListener("click", () => {
+            const resultat = resposta.dataset.resultat;
+
+            if (resultat === "correcte") {
+                resposta.classList.add("resposta-correcta");
+            } else {
+                resposta.classList.add("resposta-incorrecta");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
